@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="128" viewBox="0 0 96 128">
+  <defs>
+    <style>
+      .eye { fill: #7ef2ff; opacity: 0.9; }
+      .nose { fill: #4f6a73; opacity: 0.8; }
+      .mouth { fill: #8097a0; opacity: 0.85; }
+    </style>
+  </defs>
+
+  <g>
+    <ellipse class="eye" cx="9" cy="11" rx="2" ry="1.2"/>
+    <ellipse class="eye" cx="15" cy="11" rx="2" ry="1.2"/>
+    <rect class="nose" x="11.2" y="12.5" width="1.6" height="2.8" rx="0.8"/>
+    <rect class="mouth" x="9.6" y="16.8" width="6" height="1.2" rx="0.6"/>
+  </g>
+  <g transform="translate(32,0)">
+    <ellipse class="eye" cx="9" cy="11" rx="2" ry="1.2"/>
+    <ellipse class="eye" cx="15" cy="11" rx="2" ry="1.2"/>
+    <rect class="nose" x="11.2" y="12.5" width="1.6" height="2.8" rx="0.8"/>
+    <rect class="mouth" x="9.3" y="16.8" width="6.4" height="1.2" rx="0.6"/>
+  </g>
+  <g transform="translate(64,0)">
+    <ellipse class="eye" cx="9" cy="11" rx="2" ry="1.2"/>
+    <ellipse class="eye" cx="15" cy="11" rx="2" ry="1.2"/>
+    <rect class="nose" x="11.2" y="12.5" width="1.6" height="2.8" rx="0.8"/>
+    <rect class="mouth" x="9.4" y="16.8" width="6.2" height="1.2" rx="0.6"/>
+  </g>
+
+  <g transform="translate(0,32)">
+    <ellipse class="eye" cx="9" cy="11" rx="1.8" ry="1.2"/>
+    <ellipse class="eye" cx="15" cy="11" rx="1.8" ry="1.2"/>
+    <rect class="nose" x="11.2" y="12.5" width="1.6" height="2.8" rx="0.8"/>
+    <rect class="mouth" x="9.6" y="16.9" width="6" height="1.1" rx="0.55"/>
+  </g>
+  <g transform="translate(32,32)">
+    <ellipse class="eye" cx="9" cy="11" rx="1.8" ry="1.2"/>
+    <ellipse class="eye" cx="15" cy="11" rx="1.8" ry="1.2"/>
+    <rect class="nose" x="11.2" y="12.5" width="1.6" height="2.8" rx="0.8"/>
+    <rect class="mouth" x="9.3" y="16.9" width="6.4" height="1.1" rx="0.55"/>
+  </g>
+  <g transform="translate(64,32)">
+    <ellipse class="eye" cx="9" cy="11" rx="1.8" ry="1.2"/>
+    <ellipse class="eye" cx="15" cy="11" rx="1.8" ry="1.2"/>
+    <rect class="nose" x="11.2" y="12.5" width="1.6" height="2.8" rx="0.8"/>
+    <rect class="mouth" x="9.5" y="16.9" width="6.1" height="1.1" rx="0.55"/>
+  </g>
+
+  <g transform="translate(0,64)">
+    <ellipse class="eye" cx="9" cy="11" rx="2" ry="1.2"/>
+    <ellipse class="eye" cx="15" cy="11" rx="2" ry="1.2"/>
+    <rect class="nose" x="11.2" y="12.5" width="1.6" height="2.8" rx="0.8"/>
+    <rect class="mouth" x="9.6" y="16.8" width="6" height="1.2" rx="0.6"/>
+  </g>
+  <g transform="translate(32,64)">
+    <ellipse class="eye" cx="9" cy="11" rx="2" ry="1.2"/>
+    <ellipse class="eye" cx="15" cy="11" rx="2" ry="1.2"/>
+    <rect class="nose" x="11.2" y="12.5" width="1.6" height="2.8" rx="0.8"/>
+    <rect class="mouth" x="9.4" y="16.8" width="6.2" height="1.2" rx="0.6"/>
+  </g>
+  <g transform="translate(64,64)">
+    <ellipse class="eye" cx="9" cy="11" rx="2" ry="1.2"/>
+    <ellipse class="eye" cx="15" cy="11" rx="2" ry="1.2"/>
+    <rect class="nose" x="11.2" y="12.5" width="1.6" height="2.8" rx="0.8"/>
+    <rect class="mouth" x="9.2" y="16.8" width="6.6" height="1.2" rx="0.6"/>
+  </g>
+
+  <g transform="translate(0,96)">
+    <ellipse class="eye" cx="9" cy="11" rx="1.9" ry="1.2"/>
+    <ellipse class="eye" cx="15" cy="11" rx="1.9" ry="1.2"/>
+    <rect class="nose" x="11.2" y="12.5" width="1.6" height="2.8" rx="0.8"/>
+    <rect class="mouth" x="9.6" y="16.9" width="6" height="1.1" rx="0.55"/>
+  </g>
+  <g transform="translate(32,96)">
+    <ellipse class="eye" cx="9" cy="11" rx="1.9" ry="1.2"/>
+    <ellipse class="eye" cx="15" cy="11" rx="1.9" ry="1.2"/>
+    <rect class="nose" x="11.2" y="12.5" width="1.6" height="2.8" rx="0.8"/>
+    <rect class="mouth" x="9.3" y="16.9" width="6.3" height="1.1" rx="0.55"/>
+  </g>
+  <g transform="translate(64,96)">
+    <ellipse class="eye" cx="9" cy="11" rx="1.9" ry="1.2"/>
+    <ellipse class="eye" cx="15" cy="11" rx="1.9" ry="1.2"/>
+    <rect class="nose" x="11.2" y="12.5" width="1.6" height="2.8" rx="0.8"/>
+    <rect class="mouth" x="9.4" y="16.9" width="6.2" height="1.1" rx="0.55"/>
+  </g>
+</svg>

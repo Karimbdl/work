@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="128" viewBox="0 0 96 128">
+  <defs>
+    <style>
+      .line { stroke: #63f8ff; stroke-width: 1.6; stroke-linecap: round; fill: none; }
+      .plate { fill: rgba(150, 245, 255, 0.35); }
+      .pulse { fill: #6bf4ff; }
+    </style>
+  </defs>
+
+  <g>
+    <path class="line" d="M7 11 L11 11 L13 14 L16 14"/>
+    <rect class="plate" x="7" y="14.6" width="9" height="4" rx="1.4"/>
+    <circle class="pulse" cx="15.5" cy="10.8" r="1.2"/>
+  </g>
+  <g transform="translate(32,0)">
+    <path class="line" d="M7 11 L11 11 L13 14 L16 14"/>
+    <rect class="plate" x="7" y="14.6" width="9" height="4" rx="1.4"/>
+    <circle class="pulse" cx="15.5" cy="10.8" r="1.5"/>
+  </g>
+  <g transform="translate(64,0)">
+    <path class="line" d="M7 11 L11 11 L13 14 L16 14"/>
+    <rect class="plate" x="7" y="14.6" width="9" height="4" rx="1.4"/>
+    <circle class="pulse" cx="15.5" cy="10.8" r="1.1"/>
+  </g>
+
+  <g transform="translate(0,32)">
+    <path class="line" d="M7 11 L11 11 L13 14 L16 14"/>
+    <rect class="plate" x="7" y="14.6" width="9" height="4" rx="1.4"/>
+    <circle class="pulse" cx="15.5" cy="10.8" r="1.2"/>
+  </g>
+  <g transform="translate(32,32)">
+    <path class="line" d="M7 11 L11 11 L13 14 L16 14"/>
+    <rect class="plate" x="7" y="14.6" width="9" height="4" rx="1.4"/>
+    <circle class="pulse" cx="15.5" cy="10.8" r="1.5"/>
+  </g>
+  <g transform="translate(64,32)">
+    <path class="line" d="M7 11 L11 11 L13 14 L16 14"/>
+    <rect class="plate" x="7" y="14.6" width="9" height="4" rx="1.4"/>
+    <circle class="pulse" cx="15.5" cy="10.8" r="1.1"/>
+  </g>
+
+  <g transform="translate(0,64)">
+    <path class="line" d="M7 11 L11 11 L13 14 L16 14"/>
+    <rect class="plate" x="7" y="14.6" width="9" height="4" rx="1.4"/>
+    <circle class="pulse" cx="15.5" cy="10.8" r="1.2"/>
+  </g>
+  <g transform="translate(32,64)">
+    <path class="line" d="M7 11 L11 11 L13 14 L16 14"/>
+    <rect class="plate" x="7" y="14.6" width="9" height="4" rx="1.4"/>
+    <circle class="pulse" cx="15.5" cy="10.8" r="1.5"/>
+  </g>
+  <g transform="translate(64,64)">
+    <path class="line" d="M7 11 L11 11 L13 14 L16 14"/>
+    <rect class="plate" x="7" y="14.6" width="9" height="4" rx="1.4"/>
+    <circle class="pulse" cx="15.5" cy="10.8" r="1.1"/>
+  </g>
+
+  <g transform="translate(0,96)">
+    <path class="line" d="M7 11 L11 11 L13 14 L16 14"/>
+    <rect class="plate" x="7" y="14.6" width="9" height="4" rx="1.4"/>
+    <circle class="pulse" cx="15.5" cy="10.8" r="1.2"/>
+  </g>
+  <g transform="translate(32,96)">
+    <path class="line" d="M7 11 L11 11 L13 14 L16 14"/>
+    <rect class="plate" x="7" y="14.6" width="9" height="4" rx="1.4"/>
+    <circle class="pulse" cx="15.5" cy="10.8" r="1.5"/>
+  </g>
+  <g transform="translate(64,96)">
+    <path class="line" d="M7 11 L11 11 L13 14 L16 14"/>
+    <rect class="plate" x="7" y="14.6" width="9" height="4" rx="1.4"/>
+    <circle class="pulse" cx="15.5" cy="10.8" r="1.1"/>
+  </g>
+</svg>

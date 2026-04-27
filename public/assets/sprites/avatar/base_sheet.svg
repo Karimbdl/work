@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="128" viewBox="0 0 96 128">
+  <rect width="96" height="128" fill="none"/>
+
+  <!-- Row 0: down -->
+  <g transform="translate(0,0)">
+    <circle cx="16" cy="7" r="4" fill="#f3cda2"/>
+    <rect x="12" y="12" width="8" height="10" rx="2" fill="#8ca6ff"/>
+    <rect x="13" y="22" width="3" height="7" fill="#445f93"/>
+    <rect x="17" y="22" width="3" height="7" fill="#445f93"/>
+  </g>
+  <g transform="translate(32,0)">
+    <circle cx="16" cy="7" r="4" fill="#f3cda2"/>
+    <rect x="12" y="12" width="8" height="10" rx="2" fill="#8ca6ff"/>
+    <rect x="12" y="22" width="3" height="7" fill="#445f93"/>
+    <rect x="18" y="22" width="3" height="7" fill="#445f93"/>
+  </g>
+  <g transform="translate(64,0)">
+    <circle cx="16" cy="7" r="4" fill="#f3cda2"/>
+    <rect x="12" y="12" width="8" height="10" rx="2" fill="#8ca6ff"/>
+    <rect x="13" y="22" width="3" height="7" fill="#445f93"/>
+    <rect x="17" y="22" width="3" height="7" fill="#445f93"/>
+  </g>
+
+  <!-- Row 1: left -->
+  <g transform="translate(0,32)">
+    <circle cx="16" cy="7" r="4" fill="#f3cda2"/>
+    <rect x="11" y="12" width="8" height="10" rx="2" fill="#8ca6ff"/>
+    <rect x="11" y="22" width="3" height="7" fill="#445f93"/>
+    <rect x="17" y="22" width="3" height="7" fill="#445f93"/>
+  </g>
+  <g transform="translate(32,32)">
+    <circle cx="16" cy="7" r="4" fill="#f3cda2"/>
+    <rect x="11" y="12" width="8" height="10" rx="2" fill="#8ca6ff"/>
+    <rect x="10" y="22" width="3" height="7" fill="#445f93"/>
+    <rect x="17" y="22" width="3" height="7" fill="#445f93"/>
+  </g>
+  <g transform="translate(64,32)">
+    <circle cx="16" cy="7" r="4" fill="#f3cda2"/>
+    <rect x="11" y="12" width="8" height="10" rx="2" fill="#8ca6ff"/>
+    <rect x="11" y="22" width="3" height="7" fill="#445f93"/>
+    <rect x="17" y="22" width="3" height="7" fill="#445f93"/>
+  </g>
+
+  <!-- Row 2: right -->
+  <g transform="translate(0,64)">
+    <circle cx="16" cy="7" r="4" fill="#f3cda2"/>
+    <rect x="13" y="12" width="8" height="10" rx="2" fill="#8ca6ff"/>
+    <rect x="13" y="22" width="3" height="7" fill="#445f93"/>
+    <rect x="19" y="22" width="3" height="7" fill="#445f93"/>
+  </g>
+  <g transform="translate(32,64)">
+    <circle cx="16" cy="7" r="4" fill="#f3cda2"/>
+    <rect x="13" y="12" width="8" height="10" rx="2" fill="#8ca6ff"/>
+    <rect x="13" y="22" width="3" height="7" fill="#445f93"/>
+    <rect x="20" y="22" width="3" height="7" fill="#445f93"/>
+  </g>
+  <g transform="translate(64,64)">
+    <circle cx="16" cy="7" r="4" fill="#f3cda2"/>
+    <rect x="13" y="12" width="8" height="10" rx="2" fill="#8ca6ff"/>
+    <rect x="13" y="22" width="3" height="7" fill="#445f93"/>
+    <rect x="19" y="22" width="3" height="7" fill="#445f93"/>
+  </g>
+
+  <!-- Row 3: up -->
+  <g transform="translate(0,96)">
+    <circle cx="16" cy="7" r="4" fill="#d8b18a"/>
+    <rect x="12" y="12" width="8" height="10" rx="2" fill="#6d82cf"/>
+    <rect x="13" y="22" width="3" height="7" fill="#3c4d73"/>
+    <rect x="17" y="22" width="3" height="7" fill="#3c4d73"/>
+  </g>
+  <g transform="translate(32,96)">
+    <circle cx="16" cy="7" r="4" fill="#d8b18a"/>
+    <rect x="12" y="12" width="8" height="10" rx="2" fill="#6d82cf"/>
+    <rect x="12" y="22" width="3" height="7" fill="#3c4d73"/>
+    <rect x="18" y="22" width="3" height="7" fill="#3c4d73"/>
+  </g>
+  <g transform="translate(64,96)">
+    <circle cx="16" cy="7" r="4" fill="#d8b18a"/>
+    <rect x="12" y="12" width="8" height="10" rx="2" fill="#6d82cf"/>
+    <rect x="13" y="22" width="3" height="7" fill="#3c4d73"/>
+    <rect x="17" y="22" width="3" height="7" fill="#3c4d73"/>
+  </g>
+</svg>
